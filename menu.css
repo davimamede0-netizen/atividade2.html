@@ -1,0 +1,74 @@
+:root {
+    --fundo: #ccc;
+    --fonte: #ffffff
+}
+
+.bot {
+    background-color: bisque;
+    width: 300px;
+    height: 50vh;    
+}
+
+.bot2 {
+    background-color: blanchedalmond;
+    width: 300px;
+    height: 300px;
+    color: var(--fundo);
+}
+
+nav {
+    background-color: #ccc;
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: auto;
+}
+
+nav .logo {
+    background-color: #999;
+    width: 90px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav ul { 
+    margin: 0;
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+    nav .botoes  button{
+    background-color: aqua;
+    color: aquamarine;
+    padding: 10px 15px;
+    border: 0;
+    cursor: pointer;
+}
+
+@media (width > 500px) {
+    nav .botoes {
+        display: block;
+    }
+
+}
+
+nav .botoes .cadastro {
+    display: none;
+}
+
+@media (width > 700px) {
+    nav .botoes .cadastro {
+        display: inline;
+    }
+}
